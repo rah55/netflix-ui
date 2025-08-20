@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+html,body{
+   
+      width: 100%;
+    margin: 0 auto;
+    background-color: black;
+    /* position: relative; */
+    /* overflow: hidden; */
+  }
+    
+   .no-scrollbar::-webkit-scrollbar {
+        display: none; /* For Chrome, Safari, Opera */
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;  /* For IE and Edge */
+        scrollbar-width: none;  /* For Firefox */
+    }
